@@ -1,0 +1,437 @@
+.header-bg-img {
+    background: url("../img/home-banner.jpg") center/cover;
+    height: 100vh;
+}
+.container {
+    width: 1200px;
+    margin: 0 auto;
+}
+#all-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 25px;
+}
+nav ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 500px;
+}
+.fa-search {
+    margin-left: 40px;
+}
+nav a, .fa-search {
+    color: #002347;
+    font: 600 14px arial;
+    text-transform: capitalize;
+    transform: .4s;
+    cursor: pointer;
+}
+nav a:hover, .fa-search:hover {
+    color: #fdc632;
+}
+.header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 75vh;
+}
+.header-content h2 {
+    font: 600 20px arial;
+}
+.header-content h1 {
+    font: 600 48px arial;
+    padding: 20px 0 30px 0; 
+}
+.header-content h2, .header-content h1 {
+    color: #002347;
+    text-transform: uppercase;
+}
+.header-links a{
+    padding: 15px 43px;
+    text-transform: uppercase;
+    font: 600 13px arial;
+    border-radius: 5px;
+    display: inline-block;
+    transition: .4s;
+}
+.header-links a[type="link-1"] {
+    background-color: #002347;
+    color: #fdc632;
+    border: 1px solid #002347;
+    margin-right: 8px;
+}
+.header-links a[type="link-1"]:hover {
+    background: transparent;
+    color: #002347;
+}
+.header-links a[type="link-2"] {
+    background-color: #fdc632;
+    color: #002347;
+}
+.header-links a[type="link-2"]:hover {
+    background-color:#002347;
+    color: #fdc632;
+}
+#all-section-3 {
+    display: flex;
+    justify-content: space-between;
+}
+.all-section-3-box {
+    display: flex;
+    gap: 15px;
+}
+.section-3-bg-color {
+    background-color: #002347;
+    padding: 150px 0;
+}
+.section-3-content h2 {
+    font: 600 42px arial;
+    color: #fff;
+}
+.section-3-content p {
+    font: 500 16px arial;
+    color: #fff;
+    line-height: 25px;
+    margin: 20px 0 70px 0;
+}
+.section-3-box div {
+    border: 1px solid #7b8793 ;
+    display: inline-block;
+    padding: 30px;
+    font: 600 36px arial;
+    background-color: #334f6c;
+    border-radius: 5px;
+    color: #fff;
+}
+.section-3-box span {
+    font: 500 17px arial;
+    text-transform: capitalize;
+}
+form {
+    background-color: #fff;
+    display: inline-block;
+    padding: 30px;
+    text-align: center;
+}
+form h2 {
+    color: #002347;
+    font: 600 24px arial;
+}
+form p {
+    font: 500 16px arial;
+    color: #7b838a;
+    padding: 10px 0;
+}
+.section-3-input input {
+    border: 0;
+    outline: none;
+    border-bottom: 1px solid gray;
+    width: 264px;
+    margin: 15px 0;
+}
+.section-3-submit input {
+    background-color: #fdc632;
+    color: #002347;
+    padding: 15px 110px;
+    margin-top: 30px;
+    border: 0;
+    font: 600 13px arial;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: .4s;
+}
+.section-3-submit input:hover {
+    background-color: #002347 ;
+    color: #fdc632;
+}
+::placeholder {
+    text-transform: capitalize;
+    font: 600 13px arial;
+    color: #7b8793;
+}
+/* #all-section-title {
+    padding-bottom: 130px;
+} */
+.section-title, .section-5-title {
+    text-align: center;
+}
+.section-title h2{
+    color: #002347;
+    font: 600 36px arial;
+    margin-top: 100px;
+}
+.section-title p, .section-5-title p {
+    color: gray;
+    font: italic 500 16px arial;
+    margin: 10px 0 70px 0;
+}
+#all-section-1-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+.section-1-card {
+    background-color: #e3e3f085;
+    display: inline-block;
+    padding: 30px;
+    transition: .4s;
+}
+.section-1-card i{
+    font-size: 40px;
+    color: #002347;
+}
+.section-1-card:hover {
+    box-shadow: 0 0 10px #80808071;   
+}
+.section-1-card h3 {
+    font: 600 20px arial;
+    color: #002347;
+    margin: 20px 0 15px 0;
+}
+.section-1-card p {
+    font: 500 16px arial;
+    line-height: 24px;
+    color: #7b838a;
+}
+#all-section-2-cards {
+    display: flex;
+    justify-content: space-between;   
+}
+.section-2-card {
+    background-color: #f9f9ff;
+    width: 380px;
+    overflow: hidden;
+    margin-bottom: 100px; 
+    /* overflow: hidden;    */
+}
+.section-2-card:hover, .section-2-card-title h3:hover {
+    background-color: #fff;
+    color: #fdc632;
+}
+.img img{
+    width: 100%;
+    object-fit: cover;
+}
+.img img:hover {
+    transform: scale(1.1);
+}
+.section-2-card-title {
+    padding: 30px 26px;
+}
+.section-2-card-title span {
+    font: 500 13px arial;
+    background-color: #002347;
+    color: white;
+    padding: 12px 21px;
+    margin: 0 0 24px;
+    text-transform: uppercase;
+    display: inline-block;
+}
+.section-2-card-title h3 {
+    font: 600 20px arial;
+    margin: 0 0 16px;
+    text-transform: capitalize;
+}
+.section-2-card-title p {
+    font: 500 16px arial;
+    color: #7b838a;
+}
+.section-2-card-footer {
+    display: flex;
+    justify-content: space-between;
+    margin: 24px 0 0;
+}
+.card-2-footer-1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.card-2-footer-1 p {
+    margin: 0 0 0 8px;
+}
+.card-2-footer-2{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+#all-section-4-cards {
+    display:flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 100px;
+}
+.section-4-card {
+    box-shadow: 0 0 10px #e9e5e5;
+    text-align: center;  
+    padding: 0 0 30px 0;
+}
+.section-4-card img {
+    width: 100%;
+}
+.section-4-card div {
+    padding: 20px 25px;
+}
+.section-4-card h4 {
+    font: 600 20px arial;
+    color: #002347;
+}
+.section-4-card h6 {
+    font: 500 14px arial;
+    color:#7b838a;
+    margin: 0 0 30px;
+}
+.section-4-card p {
+    font: 500 16px arial;
+    color: #7b838a;
+}
+.section-4-card div h4 {
+    margin: 10px;
+}
+.section-4-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.section-4-icons a{   
+    color:#7b838a ;
+    transition: .4s;
+}
+.section-4-icons a:hover {
+    color: #fdc632;
+}
+.section-4-card:hover{
+    box-shadow: 0 0 10px #dedada;
+}
+.section-5-title h2 {
+    color: #fff;
+    font: 600 36px arial;
+    /* margin-top: 100px; */
+}
+#all-section-5-cards {
+    display: flex;
+    justify-content: space-between;
+    overflow: hidden;
+   
+}
+.section-5-card img:hover {
+    transform: scale(1.1);
+}
+.section-6-content {
+    display: flex;
+    justify-content: space-between;
+    padding:0  0 200px ;
+}
+.section-6-card {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 55px;
+    box-shadow: 0 5px 5px #dedada
+}
+.section-6-card:hover {
+    box-shadow: 0 10px 10px #d7d4d4;
+}
+.section-6-card img {
+    border-radius: 5px;
+    padding: 0 15px;
+}
+.section-6-card-title {
+    padding: 0 15px;
+}
+.section-6-card-title h2 {
+    font: 600 20px arial;
+    color:  #002347;  
+}
+.section-6-card-title p {
+    font: 500 16px arial;
+    color: #7b838a;
+    line-height: 25px;
+    margin-top: 20px;
+}
+.footer-bg-color {
+    background-color: #002347;
+    padding: 100px 0;
+}
+#all-footer-links {
+    display: flex;
+    justify-content: space-between;
+}
+.footer-links h2, .footer-subscribe h2{
+    color: #fff;
+    font:600 20px arial ;
+    text-transform: capitalize;
+    margin-bottom: 30px;
+}
+.footer-links li, .footer-subscribe p {
+    margin-bottom: 20px;
+}
+.footer-links a, .footer-subscribe p{
+    font: 500 16px arial;
+    color:#7b838a;
+    transition: .4s;
+}
+.footer-links a:hover {
+    color: white;
+}
+.footer-subscribe input {
+    width: 250px;
+    padding: 12px 0 12px 10px;
+    border: 0;
+    outline: none;
+    background-color: #334f6c;
+}
+::placeholder {
+    font: 500 14px arial;
+    text-transform: capitalize;
+    color: #7b838a;
+}
+.footer-subscribe button {
+    background-color: #fdc632;
+    color: #002347;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    font: 600 13px arial;
+    border: 0;
+}
+#all-footer-2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+}
+.footer-copyRight p {
+    font: 500 16px arial;
+    color: #fff;
+}
+.footer-icons a {
+    background-color: #334f6c;
+    color: #ccc;
+    padding: 12px;
+    transition: .4s;
+}
+.footer-icons a:hover {
+    background-color: #fdc632;
+    color: #002347;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
